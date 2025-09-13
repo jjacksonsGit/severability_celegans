@@ -1,0 +1,11 @@
+LICENSE
+README.md
+setup.py
+Severability.egg-info/PKG-INFO
+Severability.egg-info/SOURCES.txt
+Severability.egg-info/dependency_links.txt
+Severability.egg-info/not-zip-safe
+Severability.egg-info/requires.txt
+Severability.egg-info/top_level.txt
+severability/__init__.py
+severability/severability.py
